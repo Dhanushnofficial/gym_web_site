@@ -1,0 +1,1157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Twins Fitness Unisex Gym - Transform Your Body. Transform Your Life. Premium gym in Thottiyam, Trichy." />
+  <meta name="theme-color" content="#cc0000" />
+  <title>Twins Fitness | Unisex Gym — Thottiyam, Trichy</title>
+
+  <!-- Preconnect -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+
+  <!-- Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Rajdhani:wght@300;400;500;600;700&family=Orbitron:wght@400;500;600;700;800;900&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+
+  <!-- Main CSS -->
+  <link rel="stylesheet" href="./style.css" />
+<script src="https://sites.super.myninja.ai/_assets/ninja-daytona-script.js"></script>
+</head>
+<body>
+
+  <!-- ============================
+       CUSTOM CURSOR
+       ============================ -->
+  <div id="cursor"></div>
+  <div id="cursor-follower"></div>
+
+  <!-- ============================
+       SCROLL PROGRESS BAR
+       ============================ -->
+  <div id="scroll-progress"></div>
+
+  <!-- ============================
+       LOADING SCREEN
+       ============================ -->
+  <div id="loading-screen">
+    <div class="loading-logo">TWINS <span>FITNESS</span></div>
+    <div class="loading-bar-container">
+      <div class="loading-bar" id="loading-bar"></div>
+    </div>
+    <div class="loading-text">Loading Experience</div>
+    <div class="loading-percentage" id="loading-pct">0%</div>
+  </div>
+
+  <!-- ============================
+       PARTICLES BACKGROUND
+       ============================ -->
+  <canvas id="particles-canvas"></canvas>
+
+  <!-- ============================
+       NAVIGATION
+       ============================ -->
+  <nav id="navbar">
+    <a href="#hero" class="nav-logo">
+      <div class="logo-icon">💪</div>
+      TWINS <span class="accent">FITNESS</span>
+    </a>
+    <ul class="nav-links">
+      <li><a href="#about">About</a></li>
+      <li><a href="#plans">Plans</a></li>
+      <li><a href="#programs">Programs</a></li>
+      <li><a href="#trainers">Trainers</a></li>
+      <li><a href="#bmi">BMI</a></li>
+      <li><a href="#gallery">Gallery</a></li>
+      <li><a href="#contact">Contact</a></li>
+      <li><a href="#plans" class="nav-cta">Join Now</a></li>
+    </ul>
+    <div class="hamburger" id="hamburger">
+      <span></span><span></span><span></span>
+    </div>
+  </nav>
+
+  <!-- Mobile Menu -->
+  <div class="mobile-menu" id="mobile-menu">
+    <a href="#about" class="mobile-link">About</a>
+    <a href="#plans" class="mobile-link">Plans</a>
+    <a href="#programs" class="mobile-link">Programs</a>
+    <a href="#trainers" class="mobile-link">Trainers</a>
+    <a href="#bmi" class="mobile-link">BMI</a>
+    <a href="#gallery" class="mobile-link">Gallery</a>
+    <a href="#testimonials" class="mobile-link">Reviews</a>
+    <a href="#contact" class="mobile-link">Contact</a>
+    <a href="#plans" class="mobile-link" style="color: var(--red);">🔥 Join Now</a>
+  </div>
+
+  <!-- ============================
+       SECTION 1: HERO
+       ============================ -->
+  <section id="hero">
+    <canvas id="hero-canvas"></canvas>
+    <div class="hero-overlay"></div>
+    <div class="hero-content">
+      <div class="hero-eyebrow" id="hero-eyebrow">
+        <i class="fa-solid fa-fire"></i>
+        Thottiyam • Trichy • Tamil Nadu
+        <i class="fa-solid fa-fire"></i>
+      </div>
+      <h1 class="hero-title" id="hero-title">
+        <span class="twins" id="hero-twins">TWINS</span>
+        <span class="fitness" id="hero-fitness">FITNESS</span>
+      </h1>
+      <p class="hero-subtitle" id="hero-subtitle">Transform Your Body. Transform Your Life.</p>
+      <div class="hero-buttons" id="hero-buttons">
+        <a href="#plans" class="btn-primary">
+          <i class="fa-solid fa-bolt"></i> Join Now
+        </a>
+        <a href="#programs" class="btn-outline">
+          <i class="fa-solid fa-play"></i> Explore Programs
+        </a>
+      </div>
+    </div>
+    <div class="hero-scroll-indicator" id="hero-scroll">
+      <span class="scroll-text">Scroll Down</span>
+      <div class="scroll-line"></div>
+    </div>
+  </section>
+
+  <!-- ============================
+       SECTION 2: ABOUT
+       ============================ -->
+  <section id="about">
+    <div class="about-grid">
+      <div class="about-text-side">
+        <div class="about-badge reveal">
+          <i class="fa-solid fa-dumbbell"></i> ABOUT US
+        </div>
+        <h2 class="about-heading reveal">
+          Where Champions<br/><span>Are Built</span>
+        </h2>
+        <p class="about-body reveal">
+          Twins Fitness Unisex Gym is your ultimate destination for health, strength, and transformation. Located in the heart of Thottiyam, Trichy, we provide world-class training facilities with certified expert trainers.
+        </p>
+        <p class="about-body reveal">
+          Whether you're a beginner taking your first step or an athlete pushing boundaries, our gym is built for everyone. With state-of-the-art equipment, personalized programs, and a motivating community, we ensure every visit brings you closer to your goals.
+        </p>
+        <div class="about-features reveal">
+          <div class="about-feature">
+            <div class="feat-icon"><i class="fa-solid fa-check"></i></div>
+            State-of-the-art fitness equipment
+          </div>
+          <div class="about-feature">
+            <div class="feat-icon"><i class="fa-solid fa-check"></i></div>
+            Certified personal trainers
+          </div>
+          <div class="about-feature">
+            <div class="feat-icon"><i class="fa-solid fa-check"></i></div>
+            Dedicated men & women training zones
+          </div>
+          <div class="about-feature">
+            <div class="feat-icon"><i class="fa-solid fa-check"></i></div>
+            Flexible membership plans starting ₹1,000
+          </div>
+          <div class="about-feature">
+            <div class="feat-icon"><i class="fa-solid fa-check"></i></div>
+            Open 7 days a week — morning & evening batches
+          </div>
+        </div>
+        <a href="#plans" class="btn-primary reveal" style="display:inline-flex;margin-top:16px;">
+          <i class="fa-solid fa-arrow-right"></i> View Plans
+        </a>
+      </div>
+
+      <div class="about-stats-side">
+        <div class="stats-grid">
+          <div class="stat-card reveal">
+            <div class="stat-number">
+              <span class="counter" data-target="500">0</span><span class="stat-plus">+</span>
+            </div>
+            <div class="stat-label">Members</div>
+          </div>
+          <div class="stat-card reveal">
+            <div class="stat-number">
+              <span class="counter" data-target="8">0</span><span class="stat-plus">+</span>
+            </div>
+            <div class="stat-label">Expert Trainers</div>
+          </div>
+          <div class="stat-card reveal">
+            <div class="stat-number">
+              <span class="counter" data-target="50">0</span><span class="stat-plus">+</span>
+            </div>
+            <div class="stat-label">Workout Programs</div>
+          </div>
+          <div class="stat-card reveal">
+            <div class="stat-number">
+              <span class="counter" data-target="300">0</span><span class="stat-plus">+</span>
+            </div>
+            <div class="stat-label">Success Stories</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================
+       SECTION 3: MEMBERSHIP PLANS
+       ============================ -->
+  <section id="plans">
+    <div class="section-title-wrapper reveal">
+      <div class="section-eyebrow">Membership</div>
+      <h2 class="section-title">Choose Your <span>Plan</span></h2>
+      <p class="section-desc">Flexible plans for every goal. Transparent pricing, no hidden fees.</p>
+    </div>
+
+    <!-- Tabs -->
+    <div class="plans-tabs reveal">
+      <button class="plan-tab active" data-tab="general">General Training</button>
+      <button class="plan-tab" data-tab="cardio">Cardio</button>
+      <button class="plan-tab" data-tab="combo">Training + Cardio</button>
+      <button class="plan-tab" data-tab="personal">Personal Training</button>
+    </div>
+
+    <div class="plans-content">
+
+      <!-- General Training -->
+      <div class="plan-category active" id="tab-general">
+        <div class="plan-cards-grid">
+          <div class="plan-card reveal">
+            <div class="plan-duration">1 Month</div>
+            <div class="plan-price"><span class="currency">₹</span>1,000</div>
+            <div class="plan-period">per month</div>
+            <ul class="plan-features">
+              <li><span class="check">✦</span> Full Gym Access</li>
+              <li><span class="check">✦</span> Weight Training</li>
+              <li><span class="check">✦</span> Locker Facility</li>
+              <li><span class="check">✦</span> Diet Consultation</li>
+            </ul>
+            <button class="plan-btn" onclick="showToast('Plan selected! Contact us to enroll.')">Select Plan</button>
+          </div>
+          <div class="plan-card reveal">
+            <div class="plan-duration">3 Months</div>
+            <div class="plan-price"><span class="currency">₹</span>2,500</div>
+            <div class="plan-period">save ₹500</div>
+            <ul class="plan-features">
+              <li><span class="check">✦</span> Full Gym Access</li>
+              <li><span class="check">✦</span> Weight Training</li>
+              <li><span class="check">✦</span> Locker Facility</li>
+              <li><span class="check">✦</span> Diet Consultation</li>
+            </ul>
+            <button class="plan-btn" onclick="showToast('Plan selected! Contact us to enroll.')">Select Plan</button>
+          </div>
+          <div class="plan-card popular reveal">
+            <div class="popular-badge">⚡ Most Popular</div>
+            <div class="plan-duration">6 Months</div>
+            <div class="plan-price"><span class="currency">₹</span>5,500</div>
+            <div class="plan-period">save ₹500</div>
+            <ul class="plan-features">
+              <li><span class="check">✦</span> Full Gym Access</li>
+              <li><span class="check">✦</span> Weight Training</li>
+              <li><span class="check">✦</span> Locker Facility</li>
+              <li><span class="check">✦</span> Diet Consultation</li>
+              <li><span class="check">✦</span> Progress Tracking</li>
+            </ul>
+            <button class="plan-btn" onclick="showToast('Plan selected! Contact us to enroll.')">Select Plan</button>
+          </div>
+          <div class="plan-card reveal">
+            <div class="plan-duration">9 Months</div>
+            <div class="plan-price"><span class="currency">₹</span>8,500</div>
+            <div class="plan-period">save ₹1,000</div>
+            <ul class="plan-features">
+              <li><span class="check">✦</span> Full Gym Access</li>
+              <li><span class="check">✦</span> Weight Training</li>
+              <li><span class="check">✦</span> Locker Facility</li>
+              <li><span class="check">✦</span> Diet Consultation</li>
+              <li><span class="check">✦</span> Progress Tracking</li>
+            </ul>
+            <button class="plan-btn" onclick="showToast('Plan selected! Contact us to enroll.')">Select Plan</button>
+          </div>
+          <div class="plan-card reveal">
+            <div class="plan-duration">12 Months</div>
+            <div class="plan-price"><span class="currency">₹</span>11,000</div>
+            <div class="plan-period">best value</div>
+            <ul class="plan-features">
+              <li><span class="check">✦</span> Full Gym Access</li>
+              <li><span class="check">✦</span> Weight Training</li>
+              <li><span class="check">✦</span> Locker Facility</li>
+              <li><span class="check">✦</span> Diet Consultation</li>
+              <li><span class="check">✦</span> Progress Tracking</li>
+              <li><span class="check">✦</span> 1 Free PT Session</li>
+            </ul>
+            <button class="plan-btn" onclick="showToast('Plan selected! Contact us to enroll.')">Select Plan</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Cardio -->
+      <div class="plan-category" id="tab-cardio">
+        <div class="plan-cards-grid">
+          <div class="plan-card reveal">
+            <div class="plan-duration">1 Month</div>
+            <div class="plan-price"><span class="currency">₹</span>1,000</div>
+            <div class="plan-period">per month</div>
+            <ul class="plan-features">
+              <li><span class="check">✦</span> Treadmill Access</li>
+              <li><span class="check">✦</span> Cycling Machines</li>
+              <li><span class="check">✦</span> Elliptical Trainer</li>
+              <li><span class="check">✦</span> Cardio Classes</li>
+            </ul>
+            <button class="plan-btn" onclick="showToast('Plan selected! Contact us to enroll.')">Select Plan</button>
+          </div>
+          <div class="plan-card reveal">
+            <div class="plan-duration">3 Months</div>
+            <div class="plan-price"><span class="currency">₹</span>2,500</div>
+            <div class="plan-period">save ₹500</div>
+            <ul class="plan-features">
+              <li><span class="check">✦</span> Treadmill Access</li>
+              <li><span class="check">✦</span> Cycling Machines</li>
+              <li><span class="check">✦</span> Elliptical Trainer</li>
+              <li><span class="check">✦</span> Cardio Classes</li>
+            </ul>
+            <button class="plan-btn" onclick="showToast('Plan selected! Contact us to enroll.')">Select Plan</button>
+          </div>
+          <div class="plan-card popular reveal">
+            <div class="popular-badge">⚡ Most Popular</div>
+            <div class="plan-duration">6 Months</div>
+            <div class="plan-price"><span class="currency">₹</span>5,500</div>
+            <div class="plan-period">best value</div>
+            <ul class="plan-features">
+              <li><span class="check">✦</span> Treadmill Access</li>
+              <li><span class="check">✦</span> Cycling Machines</li>
+              <li><span class="check">✦</span> Elliptical Trainer</li>
+              <li><span class="check">✦</span> Cardio Classes</li>
+              <li><span class="check">✦</span> Heart Rate Monitor</li>
+            </ul>
+            <button class="plan-btn" onclick="showToast('Plan selected! Contact us to enroll.')">Select Plan</button>
+          </div>
+          <div class="plan-card reveal">
+            <div class="plan-duration">9 Months</div>
+            <div class="plan-price"><span class="currency">₹</span>8,500</div>
+            <div class="plan-period">save ₹1,000</div>
+            <ul class="plan-features">
+              <li><span class="check">✦</span> Treadmill Access</li>
+              <li><span class="check">✦</span> Cycling Machines</li>
+              <li><span class="check">✦</span> Elliptical Trainer</li>
+              <li><span class="check">✦</span> Cardio Classes</li>
+              <li><span class="check">✦</span> Heart Rate Monitor</li>
+            </ul>
+            <button class="plan-btn" onclick="showToast('Plan selected! Contact us to enroll.')">Select Plan</button>
+          </div>
+          <div class="plan-card reveal">
+            <div class="plan-duration">12 Months</div>
+            <div class="plan-price"><span class="currency">₹</span>11,000</div>
+            <div class="plan-period">best deal</div>
+            <ul class="plan-features">
+              <li><span class="check">✦</span> Treadmill Access</li>
+              <li><span class="check">✦</span> Cycling Machines</li>
+              <li><span class="check">✦</span> Elliptical Trainer</li>
+              <li><span class="check">✦</span> Cardio Classes</li>
+              <li><span class="check">✦</span> Heart Rate Monitor</li>
+              <li><span class="check">✦</span> Nutrition Guide</li>
+            </ul>
+            <button class="plan-btn" onclick="showToast('Plan selected! Contact us to enroll.')">Select Plan</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Combo -->
+      <div class="plan-category" id="tab-combo">
+        <div class="plan-cards-grid">
+          <div class="plan-card reveal">
+            <div class="plan-duration">1 Month</div>
+            <div class="plan-price"><span class="currency">₹</span>1,500</div>
+            <div class="plan-period">per month</div>
+            <ul class="plan-features">
+              <li><span class="check">✦</span> Full Gym Access</li>
+              <li><span class="check">✦</span> Weight Training</li>
+              <li><span class="check">✦</span> All Cardio Equipment</li>
+              <li><span class="check">✦</span> Diet Consultation</li>
+            </ul>
+            <button class="plan-btn" onclick="showToast('Plan selected! Contact us to enroll.')">Select Plan</button>
+          </div>
+          <div class="plan-card reveal">
+            <div class="plan-duration">3 Months</div>
+            <div class="plan-price"><span class="currency">₹</span>4,000</div>
+            <div class="plan-period">save ₹500</div>
+            <ul class="plan-features">
+              <li><span class="check">✦</span> Full Gym Access</li>
+              <li><span class="check">✦</span> Weight Training</li>
+              <li><span class="check">✦</span> All Cardio Equipment</li>
+              <li><span class="check">✦</span> Diet Consultation</li>
+            </ul>
+            <button class="plan-btn" onclick="showToast('Plan selected! Contact us to enroll.')">Select Plan</button>
+          </div>
+          <div class="plan-card popular reveal">
+            <div class="popular-badge">🔥 Best Value</div>
+            <div class="plan-duration">6 Months</div>
+            <div class="plan-price"><span class="currency">₹</span>8,000</div>
+            <div class="plan-period">most popular</div>
+            <ul class="plan-features">
+              <li><span class="check">✦</span> Full Gym Access</li>
+              <li><span class="check">✦</span> Weight Training</li>
+              <li><span class="check">✦</span> All Cardio Equipment</li>
+              <li><span class="check">✦</span> Diet Consultation</li>
+              <li><span class="check">✦</span> Group Classes</li>
+            </ul>
+            <button class="plan-btn" onclick="showToast('Plan selected! Contact us to enroll.')">Select Plan</button>
+          </div>
+          <div class="plan-card reveal">
+            <div class="plan-duration">9 Months</div>
+            <div class="plan-price"><span class="currency">₹</span>12,000</div>
+            <div class="plan-period">save ₹1,500</div>
+            <ul class="plan-features">
+              <li><span class="check">✦</span> Full Gym Access</li>
+              <li><span class="check">✦</span> Weight Training</li>
+              <li><span class="check">✦</span> All Cardio Equipment</li>
+              <li><span class="check">✦</span> Diet Consultation</li>
+              <li><span class="check">✦</span> Group Classes</li>
+            </ul>
+            <button class="plan-btn" onclick="showToast('Plan selected! Contact us to enroll.')">Select Plan</button>
+          </div>
+          <div class="plan-card reveal">
+            <div class="plan-duration">12 Months</div>
+            <div class="plan-price"><span class="currency">₹</span>15,000</div>
+            <div class="plan-period">ultimate plan</div>
+            <ul class="plan-features">
+              <li><span class="check">✦</span> Full Gym Access</li>
+              <li><span class="check">✦</span> Weight Training</li>
+              <li><span class="check">✦</span> All Cardio Equipment</li>
+              <li><span class="check">✦</span> Diet Consultation</li>
+              <li><span class="check">✦</span> Group Classes</li>
+              <li><span class="check">✦</span> 2 Free PT Sessions</li>
+            </ul>
+            <button class="plan-btn" onclick="showToast('Plan selected! Contact us to enroll.')">Select Plan</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Personal Training -->
+      <div class="plan-category" id="tab-personal">
+        <div class="personal-training-card reveal">
+          <div class="pt-icon">🏋️</div>
+          <div class="plan-duration" style="margin-bottom:8px;">PERSONAL TRAINING</div>
+          <div class="plan-price"><span class="currency">₹</span>5,000</div>
+          <div class="plan-period">per month</div>
+          <ul class="plan-features" style="text-align:left;max-width:320px;margin:24px auto;">
+            <li><span class="check">✦</span> 1-on-1 Dedicated Trainer</li>
+            <li><span class="check">✦</span> Customized Workout Plan</li>
+            <li><span class="check">✦</span> Daily Form Correction</li>
+            <li><span class="check">✦</span> Personalized Diet Plan</li>
+            <li><span class="check">✦</span> Weekly Progress Assessment</li>
+            <li><span class="check">✦</span> Injury Prevention Guidance</li>
+            <li><span class="check">✦</span> Supplement Advice</li>
+            <li><span class="check">✦</span> Priority Scheduling</li>
+          </ul>
+          <button class="plan-btn" style="max-width:300px;margin:0 auto;display:block;" onclick="showToast('Personal Training selected! We\'ll contact you soon.')">
+            Enroll in Personal Training
+          </button>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ============================
+       SECTION 4: WORKOUT PROGRAMS
+       ============================ -->
+  <section id="programs">
+    <div class="section-title-wrapper reveal">
+      <div class="section-eyebrow">Workout</div>
+      <h2 class="section-title">Our <span>Programs</span></h2>
+      <p class="section-desc">Science-backed training programs designed to push your limits and deliver real results.</p>
+    </div>
+
+    <div class="programs-grid">
+      <div class="program-card program-card-1 reveal">
+        <div class="program-bg">🔥</div>
+        <div class="program-overlay"></div>
+        <div class="program-content">
+          <div class="program-tag">Fat Burn</div>
+          <div class="program-icon">🔥</div>
+          <h3 class="program-name">Weight Loss</h3>
+          <p class="program-desc">Targeted fat-burning workouts combining HIIT, circuit training and metabolic conditioning to maximize calorie burn.</p>
+        </div>
+      </div>
+
+      <div class="program-card program-card-2 reveal">
+        <div class="program-bg">💪</div>
+        <div class="program-overlay"></div>
+        <div class="program-content">
+          <div class="program-tag">Hypertrophy</div>
+          <div class="program-icon">💪</div>
+          <h3 class="program-name">Muscle Gain</h3>
+          <p class="program-desc">Progressive overload training with compound and isolation movements for maximum muscle growth and definition.</p>
+        </div>
+      </div>
+
+      <div class="program-card program-card-3 reveal">
+        <div class="program-bg">⚡</div>
+        <div class="program-overlay"></div>
+        <div class="program-content">
+          <div class="program-tag">Power</div>
+          <div class="program-icon">⚡</div>
+          <h3 class="program-name">Strength Training</h3>
+          <p class="program-desc">Build raw power through powerlifting fundamentals — squat, bench press, and deadlift progressions.</p>
+        </div>
+      </div>
+
+      <div class="program-card program-card-4 reveal">
+        <div class="program-bg">🏃</div>
+        <div class="program-overlay"></div>
+        <div class="program-content">
+          <div class="program-tag">Endurance</div>
+          <div class="program-icon">🏃</div>
+          <h3 class="program-name">Cardio Fitness</h3>
+          <p class="program-desc">Improve stamina, heart health and endurance with structured cardio training on premium equipment.</p>
+        </div>
+      </div>
+
+      <div class="program-card program-card-5 reveal">
+        <div class="program-bg">🌸</div>
+        <div class="program-overlay"></div>
+        <div class="program-content">
+          <div class="program-tag">Women Only</div>
+          <div class="program-icon">🌸</div>
+          <h3 class="program-name">Women Fitness</h3>
+          <p class="program-desc">Dedicated programs for women focusing on toning, flexibility, posture, and confident body transformation.</p>
+        </div>
+      </div>
+
+      <div class="program-card program-card-6 reveal">
+        <div class="program-bg">🧠</div>
+        <div class="program-overlay"></div>
+        <div class="program-content">
+          <div class="program-tag">Athletic</div>
+          <div class="program-icon">🧠</div>
+          <h3 class="program-name">Functional Training</h3>
+          <p class="program-desc">Real-world movement patterns, core stability and athletic performance training for everyday strength.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================
+       SECTION 5: TRAINERS
+       ============================ -->
+  <section id="trainers">
+    <div class="section-title-wrapper reveal">
+      <div class="section-eyebrow">Expert Team</div>
+      <h2 class="section-title">Our <span>Trainers</span></h2>
+      <p class="section-desc">Certified professionals passionate about transforming lives through fitness.</p>
+    </div>
+
+    <div class="trainers-grid">
+      <div class="trainer-card reveal">
+        <div class="trainer-img-wrap">
+          <div class="trainer-placeholder">🏋️</div>
+          <div class="trainer-img-overlay"></div>
+        </div>
+        <div class="trainer-info">
+          <div class="trainer-name">Arjun Kumar</div>
+          <div class="trainer-role">Head Trainer · Strength & Conditioning</div>
+          <div class="trainer-stats">
+            <div class="t-stat">
+              <div class="t-stat-val">8+</div>
+              <div class="t-stat-lbl">Years Exp</div>
+            </div>
+            <div class="t-divider"></div>
+            <div class="t-stat">
+              <div class="t-stat-val">200+</div>
+              <div class="t-stat-lbl">Clients</div>
+            </div>
+            <div class="t-divider"></div>
+            <div class="t-stat">
+              <div class="t-stat-val">5★</div>
+              <div class="t-stat-lbl">Rating</div>
+            </div>
+          </div>
+          <div class="trainer-socials">
+            <a href="#" class="t-social"><i class="fab fa-instagram"></i></a>
+            <a href="#" class="t-social"><i class="fab fa-youtube"></i></a>
+            <a href="#" class="t-social"><i class="fab fa-whatsapp"></i></a>
+          </div>
+        </div>
+      </div>
+
+      <div class="trainer-card reveal">
+        <div class="trainer-img-wrap">
+          <div class="trainer-placeholder">🧘</div>
+          <div class="trainer-img-overlay"></div>
+        </div>
+        <div class="trainer-info">
+          <div class="trainer-name">Priya Devi</div>
+          <div class="trainer-role">Women's Fitness · Yoga & Cardio</div>
+          <div class="trainer-stats">
+            <div class="t-stat">
+              <div class="t-stat-val">5+</div>
+              <div class="t-stat-lbl">Years Exp</div>
+            </div>
+            <div class="t-divider"></div>
+            <div class="t-stat">
+              <div class="t-stat-val">150+</div>
+              <div class="t-stat-lbl">Clients</div>
+            </div>
+            <div class="t-divider"></div>
+            <div class="t-stat">
+              <div class="t-stat-val">5★</div>
+              <div class="t-stat-lbl">Rating</div>
+            </div>
+          </div>
+          <div class="trainer-socials">
+            <a href="#" class="t-social"><i class="fab fa-instagram"></i></a>
+            <a href="#" class="t-social"><i class="fab fa-youtube"></i></a>
+            <a href="#" class="t-social"><i class="fab fa-whatsapp"></i></a>
+          </div>
+        </div>
+      </div>
+
+      <div class="trainer-card reveal">
+        <div class="trainer-img-wrap">
+          <div class="trainer-placeholder">💥</div>
+          <div class="trainer-img-overlay"></div>
+        </div>
+        <div class="trainer-info">
+          <div class="trainer-name">Ravi Raj</div>
+          <div class="trainer-role">Bodybuilding · Nutrition Coach</div>
+          <div class="trainer-stats">
+            <div class="t-stat">
+              <div class="t-stat-val">6+</div>
+              <div class="t-stat-lbl">Years Exp</div>
+            </div>
+            <div class="t-divider"></div>
+            <div class="t-stat">
+              <div class="t-stat-val">180+</div>
+              <div class="t-stat-lbl">Clients</div>
+            </div>
+            <div class="t-divider"></div>
+            <div class="t-stat">
+              <div class="t-stat-val">5★</div>
+              <div class="t-stat-lbl">Rating</div>
+            </div>
+          </div>
+          <div class="trainer-socials">
+            <a href="#" class="t-social"><i class="fab fa-instagram"></i></a>
+            <a href="#" class="t-social"><i class="fab fa-youtube"></i></a>
+            <a href="#" class="t-social"><i class="fab fa-whatsapp"></i></a>
+          </div>
+        </div>
+      </div>
+
+      <div class="trainer-card reveal">
+        <div class="trainer-img-wrap">
+          <div class="trainer-placeholder">🏃</div>
+          <div class="trainer-img-overlay"></div>
+        </div>
+        <div class="trainer-info">
+          <div class="trainer-name">Sathish Vel</div>
+          <div class="trainer-role">Cardio Specialist · Functional Fitness</div>
+          <div class="trainer-stats">
+            <div class="t-stat">
+              <div class="t-stat-val">4+</div>
+              <div class="t-stat-lbl">Years Exp</div>
+            </div>
+            <div class="t-divider"></div>
+            <div class="t-stat">
+              <div class="t-stat-val">120+</div>
+              <div class="t-stat-lbl">Clients</div>
+            </div>
+            <div class="t-divider"></div>
+            <div class="t-stat">
+              <div class="t-stat-val">5★</div>
+              <div class="t-stat-lbl">Rating</div>
+            </div>
+          </div>
+          <div class="trainer-socials">
+            <a href="#" class="t-social"><i class="fab fa-instagram"></i></a>
+            <a href="#" class="t-social"><i class="fab fa-youtube"></i></a>
+            <a href="#" class="t-social"><i class="fab fa-whatsapp"></i></a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================
+       SECTION 6: BMI CALCULATOR
+       ============================ -->
+  <section id="bmi">
+    <div class="section-title-wrapper reveal">
+      <div class="section-eyebrow">Health Tool</div>
+      <h2 class="section-title">BMI <span>Calculator</span></h2>
+      <p class="section-desc">Find out your Body Mass Index and get personalized fitness recommendations.</p>
+    </div>
+
+    <div class="bmi-wrapper">
+      <div class="bmi-card reveal">
+        <div class="bmi-unit-toggle">
+          <button class="unit-btn active" id="unit-metric" onclick="setUnit('metric')">Metric (cm / kg)</button>
+          <button class="unit-btn" id="unit-imperial" onclick="setUnit('imperial')">Imperial (ft·in / lbs)</button>
+        </div>
+
+        <div class="bmi-inputs">
+          <div class="bmi-field">
+            <label id="height-label">Height (cm)</label>
+            <input type="number" id="bmi-height" placeholder="e.g. 170" min="50" max="280" />
+          </div>
+          <div class="bmi-field">
+            <label id="weight-label">Weight (kg)</label>
+            <input type="number" id="bmi-weight" placeholder="e.g. 70" min="10" max="500" />
+          </div>
+        </div>
+
+        <!-- Imperial sub-inputs (hidden by default) -->
+        <div id="imperial-fields" style="display:none;margin-bottom:20px;">
+          <div class="bmi-inputs">
+            <div class="bmi-field">
+              <label>Feet</label>
+              <input type="number" id="bmi-feet" placeholder="e.g. 5" min="1" max="9" />
+            </div>
+            <div class="bmi-field">
+              <label>Inches</label>
+              <input type="number" id="bmi-inches" placeholder="e.g. 7" min="0" max="11" />
+            </div>
+          </div>
+        </div>
+
+        <button class="bmi-calculate-btn" onclick="calculateBMI()">
+          Calculate BMI
+        </button>
+
+        <div class="bmi-result" id="bmi-result">
+          <div class="bmi-result-card">
+            <div class="bmi-value-display" id="bmi-value">--</div>
+            <div class="bmi-status" id="bmi-status">--</div>
+            <div class="bmi-gauge">
+              <div class="bmi-gauge-fill" id="bmi-gauge-fill"></div>
+            </div>
+            <p class="bmi-desc" id="bmi-desc"></p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================
+       SECTION 7: GALLERY
+       ============================ -->
+  <section id="gallery">
+    <div class="section-title-wrapper reveal">
+      <div class="section-eyebrow">Our Space</div>
+      <h2 class="section-title">Gym <span>Gallery</span></h2>
+      <p class="section-desc">A glimpse into the world-class environment where champions are made.</p>
+    </div>
+
+    <div class="gallery-grid">
+      <div class="gallery-item reveal" onclick="openLightbox(this)">
+        <div class="gallery-placeholder" style="background:linear-gradient(135deg,#1a0505,#2d0808);">
+          <span>🏋️</span><span>Weight Area</span>
+        </div>
+        <div class="gallery-overlay"><div class="gallery-zoom-icon">⊕</div></div>
+      </div>
+      <div class="gallery-item reveal" onclick="openLightbox(this)">
+        <div class="gallery-placeholder" style="background:linear-gradient(135deg,#0a0a1a,#0d0d28);">
+          <span>🚴</span><span>Cardio Zone</span>
+        </div>
+        <div class="gallery-overlay"><div class="gallery-zoom-icon">⊕</div></div>
+      </div>
+      <div class="gallery-item reveal" onclick="openLightbox(this)">
+        <div class="gallery-placeholder" style="background:linear-gradient(135deg,#0a1a0a,#0a2810);">
+          <span>🥊</span><span>Boxing Area</span>
+        </div>
+        <div class="gallery-overlay"><div class="gallery-zoom-icon">⊕</div></div>
+      </div>
+      <div class="gallery-item reveal" onclick="openLightbox(this)">
+        <div class="gallery-placeholder" style="background:linear-gradient(135deg,#1a1508,#281c08);">
+          <span>🧘</span><span>Yoga Studio</span>
+        </div>
+        <div class="gallery-overlay"><div class="gallery-zoom-icon">⊕</div></div>
+      </div>
+      <div class="gallery-item reveal" onclick="openLightbox(this)">
+        <div class="gallery-placeholder" style="background:linear-gradient(135deg,#1a0a10,#28081a);">
+          <span>💪</span><span>Free Weights</span>
+        </div>
+        <div class="gallery-overlay"><div class="gallery-zoom-icon">⊕</div></div>
+      </div>
+      <div class="gallery-item reveal" onclick="openLightbox(this)">
+        <div class="gallery-placeholder" style="background:linear-gradient(135deg,#100a1a,#180828);">
+          <span>🏃</span><span>Treadmill Zone</span>
+        </div>
+        <div class="gallery-overlay"><div class="gallery-zoom-icon">⊕</div></div>
+      </div>
+      <div class="gallery-item reveal" onclick="openLightbox(this)">
+        <div class="gallery-placeholder" style="background:linear-gradient(135deg,#1a0a08,#281208);">
+          <span>⚡</span><span>Strength Area</span>
+        </div>
+        <div class="gallery-overlay"><div class="gallery-zoom-icon">⊕</div></div>
+      </div>
+      <div class="gallery-item reveal" onclick="openLightbox(this)">
+        <div class="gallery-placeholder" style="background:linear-gradient(135deg,#081a10,#08281a);">
+          <span>🌸</span><span>Women's Zone</span>
+        </div>
+        <div class="gallery-overlay"><div class="gallery-zoom-icon">⊕</div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Lightbox -->
+  <div id="lightbox" onclick="closeLightbox()">
+    <div class="lightbox-inner">
+      <div id="lightbox-content" style="width:500px;height:400px;background:#111;display:flex;align-items:center;justify-content:center;font-size:6rem;"></div>
+    </div>
+    <button class="lightbox-close" onclick="closeLightbox()">✕</button>
+  </div>
+
+  <!-- ============================
+       SECTION 8: TESTIMONIALS
+       ============================ -->
+  <section id="testimonials">
+    <div class="section-title-wrapper reveal">
+      <div class="section-eyebrow">Reviews</div>
+      <h2 class="section-title">What Our <span>Members Say</span></h2>
+      <p class="section-desc">Real transformations. Real stories. Real results.</p>
+    </div>
+
+    <div class="testimonials-slider-wrapper">
+      <div class="testimonials-slider">
+        <div class="testimonials-track" id="testimonials-track">
+
+          <div class="testimonial-slide">
+            <div class="testimonial-card">
+              <div class="testimonial-stars">
+                <span>★</span><span>★</span><span>★</span><span>★</span><span>★</span>
+              </div>
+              <p class="testimonial-quote">
+                Twins Fitness completely changed my life. In just 4 months, I lost 18 kg and gained confidence I never had before. The trainers are incredibly supportive and the environment is motivating every single day.
+              </p>
+              <div class="testimonial-author">
+                <div class="author-avatar">M</div>
+                <div class="author-info">
+                  <div class="author-name">Mohamed Ali</div>
+                  <div class="author-tag">Lost 18 kg · 4 months</div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="testimonial-slide">
+            <div class="testimonial-card">
+              <div class="testimonial-stars">
+                <span>★</span><span>★</span><span>★</span><span>★</span><span>★</span>
+              </div>
+              <p class="testimonial-quote">
+                As a working woman, I was skeptical about joining a gym. But Twins Fitness has a dedicated women's zone and the trainers truly understand our needs. I feel stronger and healthier than ever before!
+              </p>
+              <div class="testimonial-author">
+                <div class="author-avatar">S</div>
+                <div class="author-info">
+                  <div class="author-name">Sangeetha R</div>
+                  <div class="author-tag">Women's Fitness · 6 months</div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="testimonial-slide">
+            <div class="testimonial-card">
+              <div class="testimonial-stars">
+                <span>★</span><span>★</span><span>★</span><span>★</span><span>★</span>
+              </div>
+              <p class="testimonial-quote">
+                Best gym in Thottiyam, hands down. The equipment is top-notch, the trainers are knowledgeable, and the atmosphere pushes you to give 100% every day. The membership plans are very affordable too!
+              </p>
+              <div class="testimonial-author">
+                <div class="author-avatar">K</div>
+                <div class="author-info">
+                  <div class="author-name">Karthik Subramani</div>
+                  <div class="author-tag">Muscle Gain · 1 year member</div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="testimonial-slide">
+            <div class="testimonial-card">
+              <div class="testimonial-stars">
+                <span>★</span><span>★</span><span>★</span><span>★</span><span>★</span>
+              </div>
+              <p class="testimonial-quote">
+                I joined the personal training program and it was the best investment I ever made. My trainer created a custom plan and was there with me every step of the way. Gained 8 kg of muscle in 5 months!
+              </p>
+              <div class="testimonial-author">
+                <div class="author-avatar">R</div>
+                <div class="author-info">
+                  <div class="author-name">Rajesh Murugan</div>
+                  <div class="author-tag">Personal Training · Gained 8kg</div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="testimonial-slide">
+            <div class="testimonial-card">
+              <div class="testimonial-stars">
+                <span>★</span><span>★</span><span>★</span><span>★</span><span>★</span>
+              </div>
+              <p class="testimonial-quote">
+                The cardio section is amazing with excellent machines and great music. The combo membership is a steal! I've improved my stamina massively and feel like a completely new person. Highly recommended!
+              </p>
+              <div class="testimonial-author">
+                <div class="author-avatar">A</div>
+                <div class="author-info">
+                  <div class="author-name">Anitha Krishnan</div>
+                  <div class="author-tag">Cardio + Training · 8 months</div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+
+      <div class="slider-controls">
+        <button class="slider-btn" id="prev-btn" onclick="changeSlide(-1)">←</button>
+        <div class="slider-dots" id="slider-dots">
+          <div class="slider-dot active" onclick="goToSlide(0)"></div>
+          <div class="slider-dot" onclick="goToSlide(1)"></div>
+          <div class="slider-dot" onclick="goToSlide(2)"></div>
+          <div class="slider-dot" onclick="goToSlide(3)"></div>
+          <div class="slider-dot" onclick="goToSlide(4)"></div>
+        </div>
+        <button class="slider-btn" id="next-btn" onclick="changeSlide(1)">→</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================
+       SECTION 9: CONTACT
+       ============================ -->
+  <section id="contact">
+    <div class="section-title-wrapper reveal">
+      <div class="section-eyebrow">Get In Touch</div>
+      <h2 class="section-title">Contact <span>Us</span></h2>
+      <p class="section-desc">Start your fitness journey today. We're here to guide you every step of the way.</p>
+    </div>
+
+    <div class="contact-grid">
+      <div class="contact-info reveal">
+        <h3 class="contact-info-title">Let's Talk <span>Fitness</span></h3>
+        <p class="contact-body">
+          Have questions about membership, programs, or personal training? Reach out to us — our team is ready to help you get started on your transformation journey.
+        </p>
+
+        <div class="contact-details">
+          <div class="contact-detail-item">
+            <div class="contact-icon"><i class="fas fa-map-marker-alt"></i></div>
+            <div class="contact-detail-content">
+              <div class="contact-detail-label">Address</div>
+              <div class="contact-detail-value">
+                Union Office, VAR Thirumana Mandapam Road,<br/>
+                Balasamudram, Thottiyam,<br/>
+                Trichy – 621 203
+              </div>
+            </div>
+          </div>
+
+          <div class="contact-detail-item">
+            <div class="contact-icon"><i class="fas fa-phone"></i></div>
+            <div class="contact-detail-content">
+              <div class="contact-detail-label">Phone</div>
+              <div class="contact-detail-value">
+                <a href="tel:+916383646379">📞 63836 46379</a><br/>
+                <a href="tel:+918925664450">📞 89256 64450</a>
+              </div>
+            </div>
+          </div>
+
+          <div class="contact-detail-item">
+            <div class="contact-icon"><i class="fab fa-instagram"></i></div>
+            <div class="contact-detail-content">
+              <div class="contact-detail-label">Instagram</div>
+              <div class="contact-detail-value">
+                <a href="https://instagram.com/twinsfitness007" target="_blank">@twinsfitness007</a>
+              </div>
+            </div>
+          </div>
+
+          <div class="contact-detail-item">
+            <div class="contact-icon"><i class="fas fa-clock"></i></div>
+            <div class="contact-detail-content">
+              <div class="contact-detail-label">Timing</div>
+              <div class="contact-detail-value">
+                Morning: 5:00 AM – 9:00 AM<br/>
+                Evening: 4:00 PM – 9:00 PM
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="map-container" style="margin-top:32px;">
+          <div class="map-placeholder">
+            <div class="map-icon">📍</div>
+            <span>VAR Thirumana Mandapam Road, Balasamudram</span>
+            <span style="font-size:0.8rem;color:var(--grey);">Thottiyam, Trichy – 621 203</span>
+            <a href="https://maps.google.com?q=Thottiyam+Trichy+Tamil+Nadu" target="_blank"
+               style="color:var(--red);font-family:var(--font-tech);font-size:0.65rem;letter-spacing:0.2em;text-transform:uppercase;text-decoration:none;margin-top:8px;">
+              Open in Google Maps ↗
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <div class="contact-right reveal">
+        <form class="contact-form" onsubmit="handleFormSubmit(event)">
+          <div class="form-row">
+            <div class="form-group">
+              <label>First Name</label>
+              <input type="text" name="fname" placeholder="Your first name" required />
+            </div>
+            <div class="form-group">
+              <label>Last Name</label>
+              <input type="text" name="lname" placeholder="Your last name" />
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label>Phone Number</label>
+            <input type="tel" name="phone" placeholder="Your phone number" required />
+          </div>
+
+          <div class="form-group">
+            <label>Email Address</label>
+            <input type="email" name="email" placeholder="your@email.com" />
+          </div>
+
+          <div class="form-group">
+            <label>Interested In</label>
+            <select name="interest">
+              <option value="" style="background:#111;">Select a program...</option>
+              <option style="background:#111;">General Training</option>
+              <option style="background:#111;">Cardio Fitness</option>
+              <option style="background:#111;">Training + Cardio Combo</option>
+              <option style="background:#111;">Personal Training</option>
+              <option style="background:#111;">Women's Fitness</option>
+              <option style="background:#111;">Weight Loss</option>
+              <option style="background:#111;">Muscle Gain</option>
+            </select>
+          </div>
+
+          <div class="form-group">
+            <label>Message</label>
+            <textarea name="message" placeholder="Tell us about your fitness goals..."></textarea>
+          </div>
+
+          <button type="submit" class="form-submit-btn">
+            Send Message 🚀
+          </button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================
+       FOOTER
+       ============================ -->
+  <footer id="footer">
+    <div class="footer-top">
+      <div class="footer-brand">
+        <div class="footer-logo">TWINS <span>FITNESS</span></div>
+        <p class="footer-tagline">
+          Your ultimate fitness destination in Thottiyam, Trichy. We forge champions. We build futures. Join the Twins Fitness family today.
+        </p>
+        <div class="footer-socials">
+          <a href="https://instagram.com/twinsfitness007" target="_blank" class="footer-social">
+            <i class="fab fa-instagram"></i>
+          </a>
+          <a href="https://wa.me/916383646379" target="_blank" class="footer-social">
+            <i class="fab fa-whatsapp"></i>
+          </a>
+          <a href="tel:+916383646379" class="footer-social">
+            <i class="fas fa-phone"></i>
+          </a>
+          <a href="#" class="footer-social">
+            <i class="fab fa-youtube"></i>
+          </a>
+          <a href="#" class="footer-social">
+            <i class="fab fa-facebook"></i>
+          </a>
+        </div>
+      </div>
+
+      <div>
+        <div class="footer-col-title">Quick Links</div>
+        <ul class="footer-links">
+          <li><a href="#about">About Us</a></li>
+          <li><a href="#plans">Membership Plans</a></li>
+          <li><a href="#programs">Workout Programs</a></li>
+          <li><a href="#trainers">Our Trainers</a></li>
+          <li><a href="#gallery">Gallery</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <div class="footer-col-title">Programs</div>
+        <ul class="footer-links">
+          <li><a href="#programs">Weight Loss</a></li>
+          <li><a href="#programs">Muscle Gain</a></li>
+          <li><a href="#programs">Strength Training</a></li>
+          <li><a href="#programs">Cardio Fitness</a></li>
+          <li><a href="#programs">Women Fitness</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <div class="footer-col-title">Contact</div>
+        <ul class="footer-links">
+          <li><a href="tel:+916383646379">63836 46379</a></li>
+          <li><a href="tel:+918925664450">89256 64450</a></li>
+          <li><a href="https://instagram.com/twinsfitness007" target="_blank">@twinsfitness007</a></li>
+          <li><a href="#contact">Send Message</a></li>
+          <li><a href="#bmi">BMI Calculator</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <div class="footer-copy">
+        © 2024 <span>Twins Fitness</span> Unisex Gym. All rights reserved. | Thottiyam, Trichy
+      </div>
+      <div class="footer-made">
+        Built with <span>❤</span> for Champions
+      </div>
+    </div>
+  </footer>
+
+  <!-- ============================
+       FLOATING CTA
+       ============================ -->
+  <div id="floating-cta">
+    <a href="#plans" class="floating-btn">
+      <i class="fa-solid fa-bolt"></i> Join Now
+    </a>
+  </div>
+
+  <!-- Music Toggle -->
+  <button id="music-toggle" title="Toggle Background Music" onclick="toggleMusic()">
+    🎵
+  </button>
+
+  <!-- Toast -->
+  <div class="toast" id="toast"></div>
+
+  <!-- ============================
+       SCRIPTS
+       ============================ -->
+  <!-- Three.js CDN -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+
+  <!-- GSAP CDN -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+
+  <!-- Main JS -->
+  <script src="./main.js"></script>
+</body>
+</html>
